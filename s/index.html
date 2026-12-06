@@ -25,11 +25,13 @@ function closePanoramica(){
      return;
    }
  }catch(e){}
- if(window.history.length>1){
-   window.history.back();
- }else{
-   window.location.href="https://t.me/sconto_click";
- }
+ const currentUrl=window.location.href;
+ try{window.history.back();}catch(e){}
+ window.setTimeout(function(){
+   if(window.location.href===currentUrl){
+     window.location.replace("https://t.me/sconto_click");
+   }
+ },700);
 }
 (function(){
  const ARCHIVE="https://script.google.com/macros/s/AKfycbxNMWgsnHNybD0HyrTgGVF81XWuWRqR12ZWk2lVTJ63WBJvBPB2dvEkrso1snOsXtNsoQ/exec";
