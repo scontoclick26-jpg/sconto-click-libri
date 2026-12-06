@@ -1,6 +1,6 @@
-Sconto Click Libri 📚
+ScontoLibri 📚
 
-Mini App Telegram dedicata ai lettori del canale Sconto Click Libri.
+Mini App Telegram dedicata ai lettori del canale ScontoLibri.
 
 🎯 Obiettivo
 
