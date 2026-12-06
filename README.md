@@ -48,4 +48,4 @@ La scheda del libro potrà contenere:
 
 Repository creato. In fase di realizzazione la Mini App e la sua pubblicazione HTTPS.
 
-Progetto Sconto Click Libri.
+Progetto ScontoLibri.
